@@ -4,11 +4,11 @@ I build Python tools for reviewing Jupyter notebooks. My starting point is a que
 
 ## [Notebook Check](https://github.com/ag-1808/notebook-check)
 
-A command-line tool that reads saved notebooks without running their cells. It flags issues such as out-of-order execution counts, oversized outputs and imports that may be missing from the current environment.
+Check a saved notebook in your browser without uploading it or running its cells. The Python CLI also scans folders, checks imports against your environment and generates HTML or JSON reports.
 
 I tried it on five notebooks from [Coding Café](https://github.com/ag-1808/coding-cafe), my FM102 coursework. In [Lab 6](https://github.com/ag-1808/coding-cafe/blob/main/lab6.ipynb), the saved execution count drops from 17 to 3 at cell 42. That gives me a specific place to check whether restarting the kernel changed the notebook's state.
 
-[Try the examples](https://github.com/ag-1808/notebook-check#try-it) · [See the tests](https://github.com/ag-1808/notebook-check/actions) · [Report a problem](https://github.com/ag-1808/notebook-check/issues/new)
+[Try it in your browser](https://ag-1808.github.io/notebook-check/) · [Install the CLI](https://github.com/ag-1808/notebook-check/releases/latest) · [See the tests](https://github.com/ag-1808/notebook-check/actions) · [Report a problem](https://github.com/ag-1808/notebook-check/issues/new)
 
 ## Selected upstream pull requests
 
