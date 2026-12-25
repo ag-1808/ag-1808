@@ -10,6 +10,13 @@ I tried it on five notebooks from [Coding Café](https://github.com/ag-1808/codi
 
 [Try it in your browser](https://ag-1808.github.io/notebook-check/) · [Install the CLI](https://github.com/ag-1808/notebook-check/releases/latest) · [See the tests](https://github.com/ag-1808/notebook-check/actions) · [Report a problem](https://github.com/ag-1808/notebook-check/issues/new)
 
+## Accepted contributions to Pygments
+
+I contributed two syntax highlighting fixes and regression tests. A Pygments maintainer committed both fixes to the upstream repository.
+
+- [VB.NET decimal literals](https://github.com/pygments/pygments/commit/cc23cc7d4c6755d7ef9b1e4f6173daa9ed908a6b) — Keep numbers with digit separators such as `1_234.56` together as one token. [PR #3653](https://github.com/pygments/pygments/pull/3653)
+- [Gherkin step arguments](https://github.com/pygments/pygments/commit/a9181665d369bb52a5e1bee5cf33eb863369fd89) — Highlight unquoted numbers in steps as numbers while keeping quoted values as strings. [PR #3652](https://github.com/pygments/pygments/pull/3652)
+
 ## Selected upstream pull requests
 
 I use small examples and regression tests to show where a conversion changes a notebook's contents. Each link shows the current review status.
